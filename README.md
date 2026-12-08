@@ -20,9 +20,12 @@ HTML 기초부터 시작해서 반응형 웹을 거쳐, 마지막에는 백엔�
 .
 ├── README.md
 └── js/
-    ├── first.html   첫 연습 (제목 h1~h5, 목록, 링크, 표)
-    └── test.html    HTML + CSS 기초 예제 (주석 설명 포함)
+    ├── day01_1_first.html              1일차 첫 연습 (제목 h1~h5, 목록, 링크)
+    ├── day01_2_html_css_example.html   1일차 HTML + CSS 기초 예제 (주석 설명 포함)
+    └── day01_3_finish.html             1일차 마무리 (제목, 목록, 링크 복습)
 ```
+
+파일 이름 규칙: `day일차_순서_내용.html` (예: `day02_1_flexbox.html`)
 
 ## 실행 방법
 
@@ -34,4 +37,4 @@ HTML 기초부터 시작해서 반응형 웹을 거쳐, 마지막에는 백엔�
 
 | 날짜 | 한 것 |
 |---|---|
-| 2026-12-08 | 저장소 시작. HTML 기본 태그 연습(`first.html`), HTML·CSS 기초 예제(`test.html`) |
+| 2026-12-08 (1일차) | 저장소 시작. HTML 기본 태그(h1~h6, p, ul/ol/li, a) 연습, HTML·CSS 기초 예제, 마무리 복습 ✅ |
