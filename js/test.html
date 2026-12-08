@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<!-- ↑ "이 파일은 HTML 문서입니다" 라는 선언. 항상 맨 첫 줄에 쓴다 -->
+
+<html lang="ko">
+<!-- html 태그 = 문서 전체를 감싸는 상자. lang="ko" 는 한국어 문서라는 뜻 -->
+
+<head>
+    <!-- head = 화면에는 안 보이는 "설정" 부분 -->
+    <meta charset="UTF-8">                  <!-- 한글이 깨지지 않게 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- 휴대폰 화면 크기에 맞추기 -->
+    <title>나의 첫 HTML</title>             <!-- 브라우저 탭에 보이는 제목 -->
+
+    <!-- =====================================================
+         CSS : HTML 을 "꾸미는" 언어
+         형식 :  선택자 { 속성: 값; 속성: 값; }
+         ===================================================== -->
+    <style>
+        /* 1) 태그 이름으로 선택 : body 는 화면 전체 */
+        body {
+            font-family: "Malgun Gothic", sans-serif;  /* 글꼴 */
+            background-color: #f5f7fa;                  /* 배경색 (연한 회색) */
+            color: #333333;                             /* 글자색 (진한 회색) */
+            margin: 0;                                  /* 바깥 여백 없애기 */
+            padding: 20px;                              /* 안쪽 여백 20px */
+        }
+
+        h1 {
+            color: #2f5d8a;           /* 제목 글자색 (파랑) */
+            text-align: center;       /* 가운데 정렬 */
+        }
+
+        h2 {
+            color: #2f5d8a;
+            border-bottom: 2px solid #2f5d8a;   /* 아래쪽 밑줄 : 두께 모양 색 */
+            padding-bottom: 5px;
+        }
+
+        /* 2) class 로 선택 : 앞에 점(.) 을 붙인다. 여러 태그에 같은 class 를 쓸 수 있다 */
+        .box {
+            background-color: white;
+            border: 1px solid #dddddd;
+            border-radius: 10px;       /* 모서리 둥글게 */
+            padding: 15px 20px;        /* 위아래 15px, 좌우 20px */
+            margin-bottom: 20px;       /* 상자 사이 간격 */
+        }
+
+        .red {
+            color: crimson;            /* 색 이름으로도 쓸 수 있다 */
+            font-weight: bold;         /* 굵게 */
+        }
+
+        /* 3) id 로 선택 : 앞에 샵(#) 을 붙인다. id 는 페이지에서 딱 하나만 */
+        #main-title {
+            font-size: 36px;           /* 글자 크기 */
+        }
+
+        /* 표 꾸미기 */
+        table {
+            border-collapse: collapse; /* 칸 사이 이중선을 한 줄로 */
+            width: 100%;
+        }
+        th, td {                       /* 쉼표 = 여러 태그에 한 번에 적용 */
+            border: 1px solid #cccccc;
+            padding: 8px;
+            text-align: center;
+        }
+        th {
+            background-color: #2f5d8a;
+            color: white;
+        }
+
+        /* 버튼 꾸미기 */
+        button {
+            background-color: #2f5d8a;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;           /* 마우스를 올리면 손가락 모양 */
+        }
+
+        /* :hover = 마우스를 올렸을 때만 적용 */
+        button:hover {
+            background-color: #1d3d5c;
+        }
+
+        a {
+            color: #2f5d8a;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- body = 화면에 실제로 보이는 부분 -->
+
+    <!-- 제목 : h1 이 가장 크고 h6 이 가장 작다 -->
+    <h1 id="main-title">나의 첫 웹 페이지</h1>
+
+
+    <!-- ===== 1. 글자 ===== -->
+    <div class="box">
+        <!-- div = 아무 의미 없는 "상자". 묶어서 꾸밀 때 쓴다 -->
+        <h2>1. 글자 쓰기</h2>
+
+        <!-- p = 문단(paragraph). 한 덩어리 글 -->
+        <p>안녕하세요! 이것은 <strong>굵은 글씨</strong>이고, 이것은 <em>기울어진 글씨</em>입니다.</p>
+
+        <!-- span = 글자 일부만 꾸미고 싶을 때 -->
+        <p>이 문장에서 <span class="red">여기만 빨간색</span>으로 바꿨어요.</p>
+
+        <!-- br = 줄바꿈 (닫는 태그가 없다) -->
+        <p>첫째 줄<br>둘째 줄</p>
+    </div>
+
+
+    <!-- ===== 2. 목록 ===== -->
+    <div class="box">
+        <h2>2. 목록 만들기</h2>
+
+        <!-- ul = 점 목록 (순서 없음), li = 목록 한 줄 -->
+        <ul>
+            <li>HTML : 내용 (뼈대)</li>
+            <li>CSS : 꾸미기 (옷)</li>
+            <li>JavaScript : 움직임 (행동)</li>
+        </ul>
+
+        <!-- ol = 번호 목록 (순서 있음) -->
+        <ol>
+            <li>파일 저장하기</li>
+            <li>브라우저로 열기</li>
+            <li>새로고침(F5)으로 바뀐 것 확인하기</li>
+        </ol>
+    </div>
+
+
+    <!-- ===== 3. 링크와 이미지 ===== -->
+    <div class="box">
+        <h2>3. 링크와 이미지</h2>
+
+        <!-- a = 링크. href 에 이동할 주소. target="_blank" 는 새 탭에서 열기 -->
+        <p><a href="https://developer.mozilla.org/ko/" target="_blank">MDN (HTML 공부 사이트) 바로가기</a></p>
+
+        <!-- img = 이미지 (닫는 태그 없음). src 는 그림 주소, alt 는 그림이 안 나올 때 보일 설명 -->
+        <!-- 같은 폴더에 cat.jpg 를 넣으면 보인다. 지금은 파일이 없어서 alt 글자가 보인다 -->
+        <img src="cat.jpg" alt="고양이 사진 (cat.jpg 파일을 같은 폴더에 넣어 보세요)" width="200">
+    </div>
+
+
+    <!-- ===== 4. 표 ===== -->
+    <div class="box">
+        <h2>4. 표 만들기</h2>
+
+        <!-- table = 표, tr = 한 줄(row), th = 제목 칸, td = 내용 칸 -->
+        <table>
+            <tr>
+                <th>요일</th>
+                <th>과목</th>
+                <th>준비물</th>
+            </tr>
+            <tr>
+                <td>월</td>
+                <td>Java</td>
+                <td>노트북</td>
+            </tr>
+            <tr>
+                <td>화</td>
+                <td>Database</td>
+                <td>DBeaver</td>
+            </tr>
+            <tr>
+                <td>수</td>
+                <td>HTML / CSS</td>
+                <td>VS Code</td>
+            </tr>
+        </table>
+    </div>
+
+
+    <!-- ===== 5. 입력 양식 ===== -->
+    <div class="box">
+        <h2>5. 입력 받기</h2>
+
+        <!-- label = 입력칸 설명, input = 입력칸 -->
+        <p>
+            <label for="name">이름 : </label>
+            <input type="text" id="name" placeholder="이름을 입력하세요">
+        </p>
+
+        <p>
+            <label for="age">나이 : </label>
+            <input type="number" id="age" min="1" max="100">
+        </p>
+
+        <p>
+            좋아하는 언어 :
+            <input type="radio" name="lang" id="java"> <label for="java">Java</label>
+            <input type="radio" name="lang" id="sql">  <label for="sql">SQL</label>
+            <input type="radio" name="lang" id="html"> <label for="html">HTML</label>
+        </p>
+
+        <!-- 버튼 : 지금은 눌러도 아무 일도 안 일어난다 (나중에 JavaScript 로 동작을 붙인다) -->
+        <button>보내기</button>
+    </div>
+
+
+    <!-- 맨 아래 꼬리말 -->
+    <p style="text-align: center; color: gray;">
+        <!-- style="..." 처럼 태그 안에 직접 CSS 를 쓸 수도 있다 (인라인 스타일). 급할 때만! -->
+        © 2026 나의 첫 HTML
+    </p>
+
+</body>
+</html>

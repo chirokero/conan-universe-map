@@ -1,0 +1,10 @@
+# 편집기·OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 나중에 백엔드 연동할 때
+node_modules/
+.env
+*.log
